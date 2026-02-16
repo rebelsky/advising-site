@@ -1,0 +1,11 @@
+#!/bin/bash
+
+echo "Synching HTML files."
+time rsync -lptgoDvz *.html rebelsky.cs.grinnell.edu:/home/rebelsky/public_html/advising
+##  echo "Synching images."
+time rsync -avz images rebelsky.cs.grinnell.edu:/home/rebelsky/public_html/advising
+echo "Synching css."
+time rsync -avz css rebelsky.cs.grinnell.edu:/home/rebelsky/public_html/advising
+# echo "Synching rss"
+# time rsync -avz rss.xml rebelsky.cs.grinnell.edu:/home/rebelsky/public_html/advising
+echo "Done"
